@@ -19,8 +19,14 @@
   }
 }
 
+
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
 }
+
+body {
+  background: #070b14;
+  color: rgb(226 232 240); /* slate-200-ish */
+}
+
